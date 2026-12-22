@@ -1,0 +1,13 @@
+.local/
+*.exe
+*.bin
+*.node
+*.jsonl
+*.log
+*.state
+*.pid
+*.tgz
+*.zip
+*.tmp
+*.request
+node_modules/
